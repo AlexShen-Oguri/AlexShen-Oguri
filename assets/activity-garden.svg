@@ -29,7 +29,7 @@
 
   <!-- Header -->
   <text x="26" y="40" class="ag-mono" font-size="12" font-weight="700" fill="#6ee7b7" letter-spacing="1.4">ACTIVITY</text>
-  <text x="854" y="40" text-anchor="end" class="ag-mono" font-size="11" fill="#8fffd0">179 contributions · last year</text>
+  <text x="854" y="40" text-anchor="end" class="ag-mono" font-size="11" fill="#8fffd0">180 contributions · last year</text>
   <line x1="26" y1="52" x2="854" y2="52" stroke="#1f342b" stroke-width="1"/>
 
   <!-- Left: Live 24-Week Contribution Heatmap (Sun-Sat) -->
@@ -181,8 +181,8 @@
       <rect x="323" y="93.0" width="12.5" height="12.5" rx="2.8" fill="#17231f"><title>2026-11-14: 0 contributions</title></rect>
       <rect x="340" y="0.0" width="12.5" height="12.5" rx="2.8" fill="#32735b"><title>2026-11-15: 5 contributions</title></rect>
       <rect x="340" y="15.5" width="12.5" height="12.5" rx="2.8" fill="#214a3b"><title>2026-11-16: 1 contributions</title></rect>
-      <rect x="340" y="31.0" width="12.5" height="12.5" rx="2.8" fill="#32735b"><title>2026-11-17: 3 contributions</title></rect>
-      <rect x="340" y="46.5" width="12.5" height="12.5" rx="2.8" fill="#32735b"><title>2026-11-18: 4 contributions</title></rect>
+      <rect x="340" y="31.0" width="12.5" height="12.5" rx="2.8" fill="#214a3b"><title>2026-11-17: 2 contributions</title></rect>
+      <rect x="340" y="46.5" width="12.5" height="12.5" rx="2.8" fill="#32735b"><title>2026-11-18: 5 contributions</title></rect>
       <rect x="340" y="62.0" width="12.5" height="12.5" rx="2.8" fill="#17231f"><title>2026-11-19: 0 contributions</title></rect>
       <rect x="340" y="77.5" width="12.5" height="12.5" rx="2.8" fill="#17231f"><title>2026-11-20: 0 contributions</title></rect>
       <rect x="340" y="93.0" width="12.5" height="12.5" rx="2.8" fill="#17231f"><title>2026-11-21: 0 contributions</title></rect>
@@ -194,13 +194,14 @@
       <rect x="357" y="77.5" width="12.5" height="12.5" rx="2.8" fill="#17231f"><title>2026-11-27: 0 contributions</title></rect>
       <rect x="357" y="93.0" width="12.5" height="12.5" rx="2.8" fill="#17231f"><title>2026-11-28: 0 contributions</title></rect>
       <rect x="374" y="0.0" width="12.5" height="12.5" rx="2.8" fill="#214a3b"><title>2026-11-29: 2 contributions</title></rect>
-      <rect x="374" y="15.5" width="12.5" height="12.5" rx="2.8" fill="#8fffd0" class="ag-hot2"><title>2026-11-30: 73 contributions</title></rect>
-      <rect x="374" y="31.0" width="12.5" height="12.5" rx="2.8" fill="#8fffd0" class="ag-hot"><title>2026-12-01: 46 contributions</title></rect>
+      <rect x="374" y="15.5" width="12.5" height="12.5" rx="2.8" fill="#8fffd0" class="ag-hot2"><title>2026-11-30: 71 contributions</title></rect>
+      <rect x="374" y="31.0" width="12.5" height="12.5" rx="2.8" fill="#8fffd0" class="ag-hot"><title>2026-12-01: 48 contributions</title></rect>
       <rect x="374" y="46.5" width="12.5" height="12.5" rx="2.8" fill="#214a3b"><title>2026-12-02: 1 contributions</title></rect>
       <rect x="374" y="62.0" width="12.5" height="12.5" rx="2.8" fill="#17231f"><title>2026-12-03: 0 contributions</title></rect>
       <rect x="374" y="77.5" width="12.5" height="12.5" rx="2.8" fill="#17231f"><title>2026-12-04: 0 contributions</title></rect>
       <rect x="374" y="93.0" width="12.5" height="12.5" rx="2.8" fill="#32735b"><title>2026-12-05: 5 contributions</title></rect>
       <rect x="391" y="0.0" width="12.5" height="12.5" rx="2.8" fill="#32735b"><title>2026-12-06: 3 contributions</title></rect>
+      <rect x="391" y="15.5" width="12.5" height="12.5" rx="2.8" fill="#214a3b"><title>2026-12-07: 1 contributions</title></rect>
     </g>
 
     <!-- Legend -->
@@ -222,18 +223,18 @@
   <g transform="translate(514, 68)">
     <rect x="0" y="0" width="162" height="58" rx="8" fill="#131e1a" stroke="#233a31" stroke-width="1"/>
     <text x="14" y="21" class="ag-mono" font-size="10" fill="#6c887b">LAST YEAR</text>
-    <text x="14" y="44" class="ag-mono" font-size="17" font-weight="700" fill="#8fffd0">179</text>
+    <text x="14" y="44" class="ag-mono" font-size="17" font-weight="700" fill="#8fffd0">180</text>
 
     <rect x="176" y="0" width="164" height="58" rx="8" fill="#131e1a" stroke="#233a31" stroke-width="1"/>
     <text x="190" y="21" class="ag-mono" font-size="10" fill="#6c887b">ACTIVE DAYS</text>
-    <text x="190" y="44" class="ag-mono" font-size="17" font-weight="700" fill="#e6f4ee">16 days</text>
+    <text x="190" y="44" class="ag-mono" font-size="17" font-weight="700" fill="#e6f4ee">17 days</text>
 
     <!-- Bottom Weekly Trend Card -->
     <rect x="0" y="68" width="340" height="60" rx="8" fill="#131e1a" stroke="#233a31" stroke-width="1"/>
     <text x="14" y="85" class="ag-mono" font-size="10" fill="#6c887b">WEEKLY ACTIVITY</text>
     <text x="326" y="85" text-anchor="end" class="ag-mono" font-size="10.5" fill="#8fffd0">108 PRs · 12w</text>
-    <path d="M 14.0 114.3 C 28.1 114.3, 28.1 115.1, 42.2 115.1 C 56.3 115.1, 56.3 112.1, 70.4 112.1 C 84.5 112.1, 84.5 116.6, 98.5 116.6 C 112.6 116.6, 112.6 121.0, 126.7 121.0 C 140.8 121.0, 140.8 121.0, 154.9 121.0 C 169.0 121.0, 169.0 121.0, 183.1 121.0 C 197.2 121.0, 197.2 121.0, 211.3 121.0 C 225.4 121.0, 225.4 113.0, 239.5 113.0 C 253.5 113.0, 253.5 121.0, 267.6 121.0 C 281.7 121.0, 281.7 96.0, 295.8 96.0 C 309.9 96.0, 309.9 117.2, 324.0 117.2 L 324.0 124 L 14.0 124 Z" fill="url(#ag-area)"/>
-    <path d="M 14.0 114.3 C 28.1 114.3, 28.1 115.1, 42.2 115.1 C 56.3 115.1, 56.3 112.1, 70.4 112.1 C 84.5 112.1, 84.5 116.6, 98.5 116.6 C 112.6 116.6, 112.6 121.0, 126.7 121.0 C 140.8 121.0, 140.8 121.0, 154.9 121.0 C 169.0 121.0, 169.0 121.0, 183.1 121.0 C 197.2 121.0, 197.2 121.0, 211.3 121.0 C 225.4 121.0, 225.4 113.0, 239.5 113.0 C 253.5 113.0, 253.5 121.0, 267.6 121.0 C 281.7 121.0, 281.7 96.0, 295.8 96.0 C 309.9 96.0, 309.9 117.2, 324.0 117.2" fill="none" stroke="#6ee7b7" stroke-width="1.8" stroke-linecap="round" filter="url(#ag-glow)"/>
-    <circle cx="324.0" cy="117.2" r="3.2" fill="#8fffd0" filter="url(#ag-glow)"/>
+    <path d="M 14.0 114.3 C 28.1 114.3, 28.1 115.1, 42.2 115.1 C 56.3 115.1, 56.3 112.1, 70.4 112.1 C 84.5 112.1, 84.5 116.6, 98.5 116.6 C 112.6 116.6, 112.6 121.0, 126.7 121.0 C 140.8 121.0, 140.8 121.0, 154.9 121.0 C 169.0 121.0, 169.0 121.0, 183.1 121.0 C 197.2 121.0, 197.2 121.0, 211.3 121.0 C 225.4 121.0, 225.4 113.0, 239.5 113.0 C 253.5 113.0, 253.5 121.0, 267.6 121.0 C 281.7 121.0, 281.7 96.0, 295.8 96.0 C 309.9 96.0, 309.9 116.6, 324.0 116.6 L 324.0 124 L 14.0 124 Z" fill="url(#ag-area)"/>
+    <path d="M 14.0 114.3 C 28.1 114.3, 28.1 115.1, 42.2 115.1 C 56.3 115.1, 56.3 112.1, 70.4 112.1 C 84.5 112.1, 84.5 116.6, 98.5 116.6 C 112.6 116.6, 112.6 121.0, 126.7 121.0 C 140.8 121.0, 140.8 121.0, 154.9 121.0 C 169.0 121.0, 169.0 121.0, 183.1 121.0 C 197.2 121.0, 197.2 121.0, 211.3 121.0 C 225.4 121.0, 225.4 113.0, 239.5 113.0 C 253.5 113.0, 253.5 121.0, 267.6 121.0 C 281.7 121.0, 281.7 96.0, 295.8 96.0 C 309.9 96.0, 309.9 116.6, 324.0 116.6" fill="none" stroke="#6ee7b7" stroke-width="1.8" stroke-linecap="round" filter="url(#ag-glow)"/>
+    <circle cx="324.0" cy="116.6" r="3.2" fill="#8fffd0" filter="url(#ag-glow)"/>
   </g>
 </svg>
