@@ -27,13 +27,8 @@
 <img src="./assets/section-projects.svg" alt="Projects" width="100%" />
 
 <p align="center">
-  <a href="https://github.com/AlexShen-Oguri/visualize-my-task">
-    <img src="./assets/project-1.svg" alt="visualize-my-task" width="48.5%" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/AlexShen-Oguri/glass-note">
-    <img src="./assets/project-2.svg" alt="glass-note" width="48.5%" />
-  </a>
+  <a href="https://github.com/AlexShen-Oguri/visualize-my-task"><img src="./assets/project-1.svg" alt="visualize-my-task" width="49%" /></a>
+  <a href="https://github.com/AlexShen-Oguri/glass-note"><img src="./assets/project-2.svg" alt="glass-note" width="49%" /></a>
 </p>
 
 <br />
