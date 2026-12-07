@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 186" width="880" height="186" role="img" aria-label="Alex Shen tech stack">
+  <defs>
+    <linearGradient id="tt-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111916"/>
+      <stop offset="100%" stop-color="#0d1311"/>
+    </linearGradient>
+    <pattern id="tt-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#29453a" opacity="0.65"/>
+    </pattern>
+    <filter id="tt-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="tt-leaf-fg" x1="0" y1="1" x2="0.2" y2="0">
+      <stop offset="0%" stop-color="#132e24"/>
+      <stop offset="55%" stop-color="#27604a"/>
+      <stop offset="100%" stop-color="#6ee7b7" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="tt-leaf-bg" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#0e221b"/>
+      <stop offset="100%" stop-color="#2a5a47" stop-opacity="0.82"/>
+    </linearGradient>
+    <g id="tt-mint-leaf">
+      <path d="M 0,0 C -3,-2.5 -8.5,-5.5 -11.5,-9.5 C -9.8,-11 -10.5,-12.5 -13,-14.5 C -15,-16.8 -15.5,-20 -14.2,-22.2 C -12.6,-23.2 -12.8,-24.4 -14,-26.2 C -14.5,-28.6 -13.2,-31.5 -11.2,-33.2 C -9.5,-33.8 -9.5,-34.8 -10,-36.4 C -9.2,-38.6 -7.2,-40.6 -5.4,-41.6 C -4.2,-42 -3.6,-43 -2.6,-44.2 C -1.4,-45.5 -0.5,-46.4 0,-47 C 0.6,-46.3 1.5,-45.4 2.7,-44 C 3.8,-42.8 4.4,-41.8 5.6,-41.4 C 7.5,-40.3 9.4,-38.3 10.1,-36.1 C 9.5,-34.6 9.6,-33.6 11.4,-32.9 C 13.4,-31.1 14.6,-28.3 14.1,-25.9 C 12.8,-24.2 12.6,-23 14.3,-21.9 C 15.6,-19.6 15.1,-16.4 13.1,-14.2 C 10.6,-12.3 10,-10.8 11.6,-9.3 C 8.6,-5.4 3.1,-2.4 0,0 Z"
+            fill="url(#tt-leaf-fg)" stroke="#8fffd0" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M 0,1 C -0.5,-14 0.6,-29 0,-44.5" fill="none" stroke="#b2ffe0" stroke-width="0.8" stroke-linecap="round" opacity="0.8"/>
+      <g fill="none" stroke="#9affd6" stroke-width="0.55" stroke-linecap="round" opacity="0.65">
+        <path d="M 0,-9.5 C -4,-11.5 -7.5,-13.5 -9.8,-16 M 0,-9.5 C 4,-11.5 7.5,-13.5 9.8,-16"/>
+        <path d="M 0,-18.5 C -4.2,-20.2 -8,-22.5 -10.5,-25.5 M 0,-18 C 4.2,-19.8 8,-22.2 10.5,-25.2"/>
+        <path d="M 0,-27.5 C -3.4,-29 -6.5,-31.2 -8.4,-34 M 0,-27 C 3.4,-28.6 6.5,-30.8 8.4,-33.6"/>
+        <path d="M 0,-35.5 C -2.1,-36.7 -4,-38.2 -5.2,-40 M 0,-35 C 2.1,-36.2 4,-37.8 5.2,-39.6"/>
+      </g>
+    </g>
+    <g id="tt-mint-leaf-bg">
+      <path d="M 0,0 C -3,-2.5 -8.5,-5.5 -11.5,-9.5 C -9.8,-11 -10.5,-12.5 -13,-14.5 C -15,-16.8 -15.5,-20 -14.2,-22.2 C -12.6,-23.2 -12.8,-24.4 -14,-26.2 C -14.5,-28.6 -13.2,-31.5 -11.2,-33.2 C -9.5,-33.8 -9.5,-34.8 -10,-36.4 C -9.2,-38.6 -7.2,-40.6 -5.4,-41.6 C -4.2,-42 -3.6,-43 -2.6,-44.2 C -1.4,-45.5 -0.5,-46.4 0,-47 C 0.6,-46.3 1.5,-45.4 2.7,-44 C 3.8,-42.8 4.4,-41.8 5.6,-41.4 C 7.5,-40.3 9.4,-38.3 10.1,-36.1 C 9.5,-34.6 9.6,-33.6 11.4,-32.9 C 13.4,-31.1 14.6,-28.3 14.1,-25.9 C 12.8,-24.2 12.6,-23 14.3,-21.9 C 15.6,-19.6 15.1,-16.4 13.1,-14.2 C 10.6,-12.3 10,-10.8 11.6,-9.3 C 8.6,-5.4 3.1,-2.4 0,0 Z"
+            fill="url(#tt-leaf-bg)" stroke="#47856b" stroke-width="0.9" opacity="0.8"/>
+      <path d="M 0,0 L 0,-43" fill="none" stroke="#5aa184" stroke-width="0.65" opacity="0.55"/>
+    </g>
+    <clipPath id="tt-clip">
+      <rect x="2" y="10" width="876" height="166" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .tt-mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .tt-pill-dot { animation: tt-breathe 3s ease-in-out infinite; }
+    .tt-d2 { animation-delay: 0.6s; }
+    .tt-d3 { animation-delay: 1.2s; }
+    .tt-d4 { animation-delay: 1.8s; }
+    @keyframes tt-breathe { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+  </style>
+
+  <!-- Main Card Frame -->
+  <rect x="2" y="10" width="876" height="166" rx="12" fill="url(#tt-bg)" stroke="#243a31" stroke-width="1.2"/>
+  <rect x="2" y="10" width="876" height="166" rx="12" fill="url(#tt-dots)" clip-path="url(#tt-clip)"/>
+
+  <!-- Detailed Draping Mint Sprig hugging top-right corner -->
+  <g opacity="0.82" clip-path="url(#tt-clip)">
+    <path d="M 880,10 C 846,18 824,38 784,36 C 756,34 736,24 712,30" fill="none" stroke="#5edba8" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M 762,33 C 752,44 740,46 736,40 C 733,36 739,34 742,38" fill="none" stroke="#458269" stroke-width="0.85" stroke-linecap="round"/>
+    <use href="#tt-mint-leaf-bg" transform="translate(848,20) rotate(-130) scale(0.6)"/>
+    <use href="#tt-mint-leaf-bg" transform="translate(804,36) rotate(-52) scale(0.56)"/>
+    <use href="#tt-mint-leaf" transform="translate(842,22) rotate(-112) scale(0.68)"/>
+    <use href="#tt-mint-leaf" transform="translate(836,24) rotate(-28) scale(0.56)"/>
+    <use href="#tt-mint-leaf" transform="translate(794,36) rotate(-132) scale(0.62)"/>
+    <use href="#tt-mint-leaf" transform="translate(788,36) rotate(-42) scale(0.55)"/>
+    <use href="#tt-mint-leaf" transform="translate(744,30) rotate(-116) scale(0.52)"/>
+    <use href="#tt-mint-leaf" transform="translate(738,29) rotate(-48) scale(0.46)"/>
+    <circle cx="712" cy="30" r="1.4" fill="#8fffd0"/>
+  </g>
+
+  <!-- Section Header -->
+  <text x="26" y="42" class="tt-mono" font-size="12" fill="#6ee7b7" font-weight="700" letter-spacing="1.4">STACK</text>
+  <line x1="26" y1="54" x2="854" y2="54" stroke="#20352c" stroke-width="1"/>
+
+  <!-- Row 1: LANGUAGES -->
+  <text x="26" y="92" class="tt-mono" font-size="11" font-weight="600" fill="#7c9a8d" letter-spacing="0.8">LANGUAGES</text>
+
+  <g transform="translate(148, 72)">
+    <rect x="0" y="0" width="124" height="32" rx="8" fill="#15231e" stroke="#2d5444" stroke-width="1"/>
+    <circle class="tt-pill-dot" cx="15" cy="16" r="3.5" fill="#8fffd0" filter="url(#tt-glow)"/>
+    <text x="27" y="20.5" class="tt-mono" font-size="12.2" fill="#e4f2ec" font-weight="600">TypeScript</text>
+
+    <rect x="136" y="0" width="124" height="32" rx="8" fill="#15231e" stroke="#2d5444" stroke-width="1"/>
+    <circle class="tt-pill-dot tt-d2" cx="151" cy="16" r="3.5" fill="#6ee7b7"/>
+    <text x="163" y="20.5" class="tt-mono" font-size="12.2" fill="#e4f2ec" font-weight="600">JavaScript</text>
+
+    <rect x="272" y="0" width="98" height="32" rx="8" fill="#15231e" stroke="#2d5444" stroke-width="1"/>
+    <circle class="tt-pill-dot tt-d3" cx="287" cy="16" r="3.5" fill="#8fffd0"/>
+    <text x="299" y="20.5" class="tt-mono" font-size="12.2" fill="#e4f2ec" font-weight="600">Python</text>
+
+    <rect x="382" y="0" width="84" height="32" rx="8" fill="#15231e" stroke="#2d5444" stroke-width="1"/>
+    <circle class="tt-pill-dot tt-d4" cx="397" cy="16" r="3.5" fill="#5edba8"/>
+    <text x="409" y="20.5" class="tt-mono" font-size="12.2" fill="#e4f2ec" font-weight="600">Java</text>
+
+    <rect x="478" y="0" width="114" height="32" rx="8" fill="#15231e" stroke="#2d5444" stroke-width="1"/>
+    <circle class="tt-pill-dot tt-d2" cx="493" cy="16" r="3.5" fill="#6ee7b7"/>
+    <text x="505" y="20.5" class="tt-mono" font-size="12.2" fill="#e4f2ec" font-weight="600">HTML / CSS</text>
+  </g>
+
+  <!-- Row 2: TOOLS & FOCUS -->
+  <text x="26" y="142" class="tt-mono" font-size="11" font-weight="600" fill="#7c9a8d" letter-spacing="0.8">BUILDING</text>
+
+  <g transform="translate(148, 122)">
+    <rect x="0" y="0" width="112" height="32" rx="8" fill="#15231e" stroke="#2d5444" stroke-width="1"/>
+    <circle class="tt-pill-dot tt-d2" cx="15" cy="16" r="3.5" fill="#8fffd0" filter="url(#tt-glow)"/>
+    <text x="27" y="20.5" class="tt-mono" font-size="12.2" fill="#e4f2ec" font-weight="600">Web Apps</text>
+
+    <rect x="124" y="0" width="112" height="32" rx="8" fill="#15231e" stroke="#2d5444" stroke-width="1"/>
+    <circle class="tt-pill-dot tt-d3" cx="139" cy="16" r="3.5" fill="#6ee7b7"/>
+    <text x="151" y="20.5" class="tt-mono" font-size="12.2" fill="#e4f2ec" font-weight="600">DevTools</text>
+
+    <rect x="248" y="0" width="124" height="32" rx="8" fill="#15231e" stroke="#2d5444" stroke-width="1"/>
+    <circle class="tt-pill-dot tt-d4" cx="263" cy="16" r="3.5" fill="#8fffd0"/>
+    <text x="275" y="20.5" class="tt-mono" font-size="12.2" fill="#e4f2ec" font-weight="600">AI / Agents</text>
+
+    <rect x="384" y="0" width="110" height="32" rx="8" fill="#15231e" stroke="#2d5444" stroke-width="1"/>
+    <circle class="tt-pill-dot" cx="399" cy="16" r="3.5" fill="#5edba8"/>
+    <text x="411" y="20.5" class="tt-mono" font-size="12.2" fill="#e4f2ec" font-weight="600">Game Dev</text>
+
+    <rect x="506" y="0" width="134" height="32" rx="8" fill="#15231e" stroke="#2d5444" stroke-width="1"/>
+    <circle class="tt-pill-dot tt-d3" cx="521" cy="16" r="3.5" fill="#6ee7b7"/>
+    <text x="533" y="20.5" class="tt-mono" font-size="12.2" fill="#e4f2ec" font-weight="600">Open Source</text>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 166 42" width="166" height="42" role="img" aria-label="alexshen.net">
+  <style>.sb-m { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }</style>
+  <rect x="2" y="2" width="162" height="38" rx="9" fill="#121c18" stroke="#2d5444" stroke-width="1.2"/>
+  <circle cx="20" cy="21" r="3.5" fill="#8fffd0"/>
+  <text x="34" y="25.5" class="sb-m" font-size="12.2" font-weight="600" fill="#e4f2ec">alexshen.net</text>
+  <text x="148" y="25" text-anchor="end" class="sb-m" font-size="12" fill="#6ee7b7">↗</text>
+</svg>

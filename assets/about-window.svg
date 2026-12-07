@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 274" width="880" height="274" role="img" aria-label="About MintyFresh and live developer telemetry">
+  <defs>
+    <pattern id="aw-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1e3129" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+    <linearGradient id="aw-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131c18"/>
+      <stop offset="100%" stop-color="#0e1412"/>
+    </linearGradient>
+    <linearGradient id="aw-pulse-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6ee7b7" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#8fffd0" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#6ee7b7" stop-opacity="0.2"/>
+    </linearGradient>
+    <filter id="aw-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="aw-leaf-fg" x1="0" y1="1" x2="0.2" y2="0">
+      <stop offset="0%" stop-color="#132e24"/>
+      <stop offset="55%" stop-color="#27604a"/>
+      <stop offset="100%" stop-color="#6ee7b7" stop-opacity="0.86"/>
+    </linearGradient>
+    <linearGradient id="aw-leaf-bg" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#0e221b"/>
+      <stop offset="100%" stop-color="#2a5a47" stop-opacity="0.8"/>
+    </linearGradient>
+    <g id="aw-mint-leaf">
+      <path d="M 0,0 C -3,-2.5 -8.5,-5.5 -11.5,-9.5 C -9.8,-11 -10.5,-12.5 -13,-14.5 C -15,-16.8 -15.5,-20 -14.2,-22.2 C -12.6,-23.2 -12.8,-24.4 -14,-26.2 C -14.5,-28.6 -13.2,-31.5 -11.2,-33.2 C -9.5,-33.8 -9.5,-34.8 -10,-36.4 C -9.2,-38.6 -7.2,-40.6 -5.4,-41.6 C -4.2,-42 -3.6,-43 -2.6,-44.2 C -1.4,-45.5 -0.5,-46.4 0,-47 C 0.6,-46.3 1.5,-45.4 2.7,-44 C 3.8,-42.8 4.4,-41.8 5.6,-41.4 C 7.5,-40.3 9.4,-38.3 10.1,-36.1 C 9.5,-34.6 9.6,-33.6 11.4,-32.9 C 13.4,-31.1 14.6,-28.3 14.1,-25.9 C 12.8,-24.2 12.6,-23 14.3,-21.9 C 15.6,-19.6 15.1,-16.4 13.1,-14.2 C 10.6,-12.3 10,-10.8 11.6,-9.3 C 8.6,-5.4 3.1,-2.4 0,0 Z"
+            fill="url(#aw-leaf-fg)" stroke="#8fffd0" stroke-width="1" stroke-linejoin="round"/>
+      <path d="M 0,1 C -0.5,-14 0.6,-29 0,-44.5" fill="none" stroke="#b2ffe0" stroke-width="0.8" stroke-linecap="round" opacity="0.8"/>
+      <g fill="none" stroke="#9affd6" stroke-width="0.55" stroke-linecap="round" opacity="0.65">
+        <path d="M 0,-9.5 C -4,-11.5 -7.5,-13.5 -9.8,-16 M 0,-9.5 C 4,-11.5 7.5,-13.5 9.8,-16"/>
+        <path d="M 0,-18.5 C -4.2,-20.2 -8,-22.5 -10.5,-25.5 M 0,-18 C 4.2,-19.8 8,-22.2 10.5,-25.2"/>
+        <path d="M 0,-27.5 C -3.4,-29 -6.5,-31.2 -8.4,-34 M 0,-27 C 3.4,-28.6 6.5,-30.8 8.4,-33.6"/>
+        <path d="M 0,-35.5 C -2.1,-36.7 -4,-38.2 -5.2,-40 M 0,-35 C 2.1,-36.2 4,-37.8 5.2,-39.6"/>
+      </g>
+    </g>
+    <g id="aw-mint-leaf-bg">
+      <path d="M 0,0 C -3,-2.5 -8.5,-5.5 -11.5,-9.5 C -9.8,-11 -10.5,-12.5 -13,-14.5 C -15,-16.8 -15.5,-20 -14.2,-22.2 C -12.6,-23.2 -12.8,-24.4 -14,-26.2 C -14.5,-28.6 -13.2,-31.5 -11.2,-33.2 C -9.5,-33.8 -9.5,-34.8 -10,-36.4 C -9.2,-38.6 -7.2,-40.6 -5.4,-41.6 C -4.2,-42 -3.6,-43 -2.6,-44.2 C -1.4,-45.5 -0.5,-46.4 0,-47 C 0.6,-46.3 1.5,-45.4 2.7,-44 C 3.8,-42.8 4.4,-41.8 5.6,-41.4 C 7.5,-40.3 9.4,-38.3 10.1,-36.1 C 9.5,-34.6 9.6,-33.6 11.4,-32.9 C 13.4,-31.1 14.6,-28.3 14.1,-25.9 C 12.8,-24.2 12.6,-23 14.3,-21.9 C 15.6,-19.6 15.1,-16.4 13.1,-14.2 C 10.6,-12.3 10,-10.8 11.6,-9.3 C 8.6,-5.4 3.1,-2.4 0,0 Z"
+            fill="url(#aw-leaf-bg)" stroke="#47856b" stroke-width="0.9" opacity="0.8"/>
+      <path d="M 0,0 L 0,-43" fill="none" stroke="#5aa184" stroke-width="0.65" opacity="0.55"/>
+    </g>
+    <clipPath id="aw-left-clip">
+      <rect x="2" y="10" width="514" height="254" rx="12"/>
+    </clipPath>
+    <clipPath id="aw-right-clip">
+      <rect x="532" y="10" width="346" height="254" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .aw-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .aw-mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .aw-wave {
+      stroke-dasharray: 260;
+      stroke-dashoffset: 260;
+      animation: aw-trace 3.6s ease-in-out infinite;
+    }
+    .aw-sway {
+      animation: aw-gentle-sway 5s ease-in-out infinite;
+      transform-origin: 482px 250px;
+    }
+    .aw-spark {
+      animation: aw-twinkle 2.8s ease-in-out infinite;
+    }
+    @keyframes aw-trace {
+      0% { stroke-dashoffset: 260; opacity: 0.3; }
+      55% { stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dashoffset: -260; opacity: 0.3; }
+    }
+    @keyframes aw-gentle-sway {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-2.5deg); }
+    }
+    @keyframes aw-twinkle {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <!-- LEFT WINDOW: about.md -->
+  <g>
+    <rect x="2" y="10" width="514" height="254" rx="12" fill="url(#aw-card)" stroke="#243a31" stroke-width="1.2"/>
+    <rect x="2" y="10" width="514" height="254" rx="12" fill="url(#aw-grid)" clip-path="url(#aw-left-clip)"/>
+
+    <!-- Window Titlebar (echoing image 2's classic - □ × chrome) -->
+    <path d="M 2 22 Q 2 10 14 10 L 504 10 Q 516 10 516 22 L 516 42 L 2 42 Z" fill="#17241f"/>
+    <line x1="2" y1="42" x2="516" y2="42" stroke="#243a31" stroke-width="1"/>
+    <circle cx="20" cy="26" r="4" fill="#6ee7b7" opacity="0.85"/>
+    <text x="34" y="30" class="aw-mono" font-size="12" fill="#8fffd0" font-weight="600">about.md</text>
+    <!-- Classic - □ × controls -->
+    <g stroke="#6b877a" stroke-width="1.2" fill="none">
+      <line x1="460" y1="26" x2="469" y2="26"/>
+      <rect x="478" y="21.5" width="8.5" height="8.5" rx="1"/>
+      <line x1="496" y1="21.5" x2="504" y2="29.5"/>
+      <line x1="504" y1="21.5" x2="496" y2="29.5"/>
+    </g>
+
+    <!-- Corner Botanical Mint Sprig tucked cleanly in bottom-right -->
+    <g class="aw-sway" opacity="0.78" clip-path="url(#aw-left-clip)">
+      <!-- Main curving branch + fine tendril -->
+      <path d="M 512,268 C 498,242 496,216 482,190 C 474,174 468,162 464,148" fill="none" stroke="#5edba8" stroke-width="1.35" stroke-linecap="round"/>
+      <path d="M 492,226 C 476,222 468,212 472,206 C 476,202 480,208 477,212" fill="none" stroke="#458269" stroke-width="0.9" stroke-linecap="round"/>
+      <!-- Background depth leaves -->
+      <use href="#aw-mint-leaf-bg" transform="translate(502,248) rotate(-52) scale(0.72)"/>
+      <use href="#aw-mint-leaf-bg" transform="translate(490,214) rotate(26) scale(0.68)"/>
+      <use href="#aw-mint-leaf-bg" transform="translate(476,182) rotate(-42) scale(0.55)"/>
+      <!-- Foreground serrated mint leaves -->
+      <use href="#aw-mint-leaf" transform="translate(498,242) rotate(-32) scale(0.76)"/>
+      <use href="#aw-mint-leaf" transform="translate(496,232) rotate(44) scale(0.66)"/>
+      <use href="#aw-mint-leaf" transform="translate(486,200) rotate(-46) scale(0.66)"/>
+      <use href="#aw-mint-leaf" transform="translate(483,194) rotate(32) scale(0.58)"/>
+      <use href="#aw-mint-leaf" transform="translate(470,168) rotate(-22) scale(0.5)"/>
+      <use href="#aw-mint-leaf" transform="translate(466,162) rotate(24) scale(0.42)"/>
+      <!-- Tiny glowing bud tip -->
+      <circle cx="464" cy="147" r="1.5" fill="#8fffd0"/>
+      <circle cx="452" cy="176" r="1.2" fill="#6ee7b7" opacity="0.7"/>
+    </g>
+
+    <!-- Main Bio Content -->
+    <text x="26" y="78" class="aw-sans" font-size="18" font-weight="700" fill="#e6f4ee">
+      <tspan>Hi, I'm </tspan><tspan fill="#8fffd0" filter="url(#aw-glow)">Alex Shen</tspan><tspan fill="#e6f4ee">.</tspan>
+    </text>
+
+    <text x="26" y="108" class="aw-sans" font-size="13.5" fill="#b7cfc4">CS sophomore at Emory University.</text>
+    <text x="26" y="128" class="aw-sans" font-size="13.5" fill="#b7cfc4">Building web apps, dev tools, and small side projects.</text>
+
+    <!-- Subtle separator -->
+    <line x1="26" y1="148" x2="438" y2="148" stroke="#22382f" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Bullet list -->
+    <g class="aw-mono" font-size="12.2">
+      <text x="26" y="178" fill="#6ee7b7">▸</text>
+      <text x="44" y="178" fill="#7c9a8d">Site</text>
+      <text x="116" y="178" fill="#8fffd0" font-weight="600">alexshen.net</text>
+
+      <text x="26" y="206" fill="#6ee7b7">▸</text>
+      <text x="44" y="206" fill="#7c9a8d">Email</text>
+      <text x="116" y="206" fill="#d5e8df">AlexShen2007@outlook.com</text>
+
+      <text x="26" y="234" fill="#6ee7b7">▸</text>
+      <text x="44" y="234" fill="#7c9a8d">Likes</text>
+      <text x="116" y="234" fill="#d5e8df">Video games · Cocktails · Whiskey</text>
+    </g>
+  </g>
+
+  <!-- RIGHT WINDOW: info.txt -->
+  <g>
+    <rect x="532" y="10" width="346" height="254" rx="12" fill="url(#aw-card)" stroke="#243a31" stroke-width="1.2"/>
+    <rect x="532" y="10" width="346" height="254" rx="12" fill="url(#aw-grid)" clip-path="url(#aw-right-clip)"/>
+
+    <!-- Window Titlebar -->
+    <path d="M 532 22 Q 532 10 544 10 L 866 10 Q 878 10 878 22 L 878 42 L 532 42 Z" fill="#17241f"/>
+    <line x1="532" y1="42" x2="878" y2="42" stroke="#243a31" stroke-width="1"/>
+    <circle cx="550" cy="26" r="4" fill="#5edba8"/>
+    <text x="564" y="30" class="aw-mono" font-size="12" fill="#8fffd0" font-weight="600">info.txt</text>
+    <text x="822" y="30" class="aw-mono" font-size="11" fill="#5edba8">/DEV</text>
+
+    <!-- Key-value spec rows -->
+    <g class="aw-mono" font-size="12">
+      <text x="552" y="72" fill="#6f8b7e">USER</text>
+      <text x="634" y="72" fill="#e6f4ee" font-weight="600">@AlexShen-Oguri</text>
+
+      <text x="552" y="98" fill="#6f8b7e">SCHOOL</text>
+      <text x="634" y="98" fill="#d5e8df">Emory University</text>
+
+      <text x="552" y="124" fill="#6f8b7e">MAJOR</text>
+      <text x="634" y="124" fill="#8fffd0">Computer Science</text>
+
+      <text x="552" y="150" fill="#6f8b7e">PRONOUN</text>
+      <text x="634" y="150" fill="#d5e8df">he/him</text>
+
+      <text x="552" y="176" fill="#6f8b7e">STATUS</text>
+      <rect x="634" y="162" width="110" height="20" rx="10" fill="#172a22" stroke="#36634f" stroke-width="1"/>
+      <circle cx="646" cy="172" r="3" fill="#8fffd0" class="aw-spark"/>
+      <text x="656" y="176" font-size="10.8" fill="#8fffd0" font-weight="600">BUILDING</text>
+    </g>
+
+    <!-- Bottom Activity Monitor -->
+    <rect x="550" y="198" width="310" height="50" rx="8" fill="#0c1210" stroke="#1f332b" stroke-width="1"/>
+    <text x="562" y="214" class="aw-mono" font-size="10" fill="#688578" letter-spacing="0.8">ACTIVITY</text>
+    <text x="808" y="214" class="aw-mono" font-size="10" fill="#6ee7b7">ONLINE</text>
+    <!-- Faint static baseline -->
+    <path d="M 562 234 L 610 234 L 621 223 L 631 241 L 643 219 L 655 236 L 696 236 L 710 226 L 722 239 L 738 221 L 752 234 L 846 234" fill="none" stroke="#213a30" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Animated bioluminescent pulse trace -->
+    <path class="aw-wave" d="M 562 234 L 610 234 L 621 223 L 631 241 L 643 219 L 655 236 L 696 236 L 710 226 L 722 239 L 738 221 L 752 234 L 846 234" fill="none" stroke="url(#aw-pulse-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#aw-glow)"/>
+  </g>
+</svg>
