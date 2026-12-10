@@ -14,9 +14,7 @@
 <br />
 
 <!-- About & Info -->
-<img src="./assets/about-window.svg" alt="About Alex Shen" width="100%" />
 
-<br />
 
 <!-- Stack -->
 <img src="./assets/tech-terrarium.svg" alt="Stack" width="100%" />
