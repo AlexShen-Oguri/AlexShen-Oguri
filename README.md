@@ -5,16 +5,15 @@
 
 <div align="center">
 
-<!-- Banner -->
-<img src="./assets/banner.jpg" alt="Minty Fresh" width="100%" />
-
 <!-- Terminal Bar -->
 <img src="./assets/hero-terminal.svg" alt="Status" width="100%" />
 
 <br />
 
 <!-- About & Info -->
+<img src="./assets/about-window.svg" alt="About Alex Shen" width="100%" />
 
+<br />
 
 <!-- Stack -->
 <img src="./assets/tech-terrarium.svg" alt="Stack" width="100%" />
